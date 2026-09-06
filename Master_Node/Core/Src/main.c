@@ -122,8 +122,6 @@ int main(void)
         last_cloud_update = HAL_GetTick();
     }
 
-    // No HAL_Delay(2000) anymore.
-    // Small delay only for CPU stability.
     HAL_Delay(1);
   }
 }
